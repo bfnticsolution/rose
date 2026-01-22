@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rose Éternelle - Saint-Valentin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌹</text></svg>">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-heart"></i>
+                <span>Rose Éternelle</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produit">La Rose</a></li>
+                <li><a href="#caracteristiques">Caractéristiques</a></li>
+                <li><a href="#commander">Commander</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero-section">
+            <div class="hero-content">
+                <h1>Rose Éternelle de Saint-Valentin</h1>
+                <p class="subtitle">L'expression parfaite d'un amour qui ne se fane jamais</p>
+                <p class="description">Offrez la rose la plus exceptionnelle pour la Saint-Valentin, préservée pour durer toute une vie et symbole d'un amour éternel.</p>
+                <a href="#commander" class="btn-primary">Commander maintenant</a>
+            </div>
+            <div class="hero-image">
+                <div class="rose-container">
+                    <div class="rose" id="main-rose">
+                        <div class="petals"></div>
+                        <div class="petals"></div>
+                        <div class="petals"></div>
+                        <div class="stem"></div>
+                        <div class="leaf"></div>
+                        <div class="leaf"></div>
+                    </div>
+                </div>
+                <div class="floating-hearts">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="produit" class="product-section">
+            <h2>La Rose Éternelle</h2>
+            <div class="product-container">
+                <div class="product-image">
+                    <div class="image-frame">
+                        <div class="rose-preview" id="rose-preview"></div>
+                    </div>
+                    <div class="color-selector">
+                        <h3>Choix de la couleur :</h3>
+                        <div class="color-options">
+                            <button class="color-option active" data-color="red" style="background-color: #c0392b;"></button>
+                            <button class="color-option" data-color="pink" style="background-color: #e84393;"></button>
+                            <button class="color-option" data-color="white" style="background-color: #f5f5f5;"></button>
+                            <button class="color-option" data-color="purple" style="background-color: #8e44ad;"></button>
+                            <button class="color-option" data-color="yellow" style="background-color: #f1c40f;"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <h3>Une création exceptionnelle</h3>
+                    <p>Notre rose éternelle est une vraie rose naturelle qui a subi un processus de préservation unique pour garder sa beauté et sa fraîcheur pendant des années, sans besoin d'entretien.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% naturelle et préservée</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Conserve sa beauté 3 à 5 ans</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ne nécessite pas d'eau ni d'entretien</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Emballage cadeau premium inclus</span>
+                        </div>
+                    </div>
+                    
+                    <div class="pricing">
+                        <div class="price">49,99€</div>
+                        <div class="old-price">69,99€</div>
+                        <div class="discount">-29%</div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <div class="quantity-selector">
+                            <button class="quantity-btn" id="decrease-qty">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10">
+                            <button class="quantity-btn" id="increase-qty">+</button>
+                        </div>
+                        <button class="btn-primary" id="add-to-cart">
+                            <i class="fas fa-cart-plus"></i> Ajouter au panier
+                        </button>
+                    </div>
+                    
+                    <div class="delivery-info">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Livraison gratuite en 48h</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="caracteristiques" class="features-section">
+            <h2>Pourquoi choisir notre rose éternelle ?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>Durabilité exceptionnelle</h3>
+                    <p>Notre processus de conservation permet à la rose de garder sa fraîcheur et son élégance pendant plusieurs années.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Qualité premium</h3>
+                    <p>Seules les roses les plus parfaites sont sélectionnées pour devenir des roses éternelles.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Symbole d'amour éternel</h3>
+                    <p>Plus qu'un simple cadeau, c'est un symbole d'un amour qui ne se fane jamais.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Certifié écoresponsable</h3>
+                    <p>Notre processus de conservation est respectueux de l'environnement.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="commander" class="order-section">
+            <div class="order-container">
+                <div class="order-form">
+                    <h2>Commander votre rose</h2>
+                    <form id="order-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Adresse de livraison</label>
+                            <textarea id="address" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message personnalisé (optionnel)</label>
+                            <textarea id="message" rows="3" placeholder="Un message d'amour à inclure avec votre rose..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Date de livraison souhaitée</label>
+                            <input type="date" id="delivery-date" required>
+                        </div>
+                        
+                        <div class="order-summary">
+                            <h3>Résumé de la commande</h3>
+                            <div class="summary-row">
+                                <span>Rose éternelle</span>
+                                <span id="summary-price">49,99€</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Livraison</span>
+                                <span>Gratuite</span>
+                            </div>
+                            <div class="summary-total">
+                                <span>Total</span>
+                                <span id="total-price">49,99€</span>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary btn-order">
+                            <i class="fas fa-gift"></i> Commander maintenant
+                        </button>
+                    </form>
+                </div>
+                <div class="order-guarantee">
+                    <div class="guarantee-card">
+                        <h3><i class="fas fa-shield-alt"></i> Garantie satisfait ou remboursé</h3>
+                        <p>Si vous n'êtes pas entièrement satisfait de votre rose éternelle, nous vous remboursons intégralement dans les 30 jours.</p>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p>Ma femme a adoré la rose éternelle ! Elle est magnifique et le message personnalisé a vraiment touché son cœur. Merci pour ce cadeau parfait pour la Saint-Valentin !</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">T</div>
+                            <div class="author-info">
+                                <strong>Thomas L.</strong>
+                                <span>Client satisfait</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-heart"></i>
+                    <span>Rose Éternelle</span>
+                </div>
+                <p>L'expression parfaite d'un amour qui dure éternellement.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Informations</h4>
+                <ul>
+                    <li><a href="#">Livraison et retours</a></li>
+                    <li><a href="#">Conditions générales</a></li>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> contact@rose-eternelle.com</li>
+                    <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Paris, France</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Rose Éternelle. Tous droits réservés.</p>
+            <p>Site créé avec <i class="fas fa-heart" style="color: #e74c3c;"></i> pour la Saint-Valentin</p>
+        </div>
+    </footer>
+
+    <div class="notification" id="notification">
+        <span id="notification-text"></span>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
